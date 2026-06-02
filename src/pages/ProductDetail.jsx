@@ -119,8 +119,14 @@ const ProductDetail = () => {
               </h1>
 
               <div className="flex items-baseline space-x-6 mb-12">
-                <span className="text-6xl font-black text-blue-600">${product.price.toFixed(2)}</span>
-                <span className="text-2xl text-gray-700 line-through font-bold">${(product.price * 1.3).toFixed(2)}</span>
+                <span className="text-6xl font-black text-blue-600">
+                  ${product.discountPrice ? product.discountPrice.toFixed(2) : product.price.toFixed(2)}
+                </span>
+                {product.discountPrice && (
+                  <span className="text-2xl text-gray-700 line-through font-bold">
+                    ${product.price.toFixed(2)}
+                  </span>
+                )}
               </div>
 
               <p className="text-gray-400 text-xl leading-relaxed mb-12 font-medium">
