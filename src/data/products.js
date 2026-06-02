@@ -1,0 +1,280 @@
+import phone from '../assets/phone.webp';
+import computer from '../assets/computer.webp';
+import headphone from '../assets/headphone.webp';
+import smartwatch from '../assets/smartwatch.webp';
+import bank from '../assets/bank.webp';
+import chair from '../assets/chair.webp';
+import bookself from '../assets/bookself.webp';
+import jacket from '../assets/jacket.webp';
+import coat from '../assets/coat.webp';
+import curology from '../assets/curology.webp';
+import bred from '../assets/bred.webp';
+import kidscar from '../assets/kidscar.webp';
+import women from '../assets/women.webp';
+import gucci from '../assets/gucci.webp';
+
+const products = [
+  // CLOTH (5)
+  {
+    id: 1,
+    category: "cloth",
+    name: "Classic T-Shirt",
+    description: "Soft cotton crew-neck tee",
+    price: 19.99,
+    discountPrice: null,
+    discountPercent: null,
+    image: "https://static.vecteezy.com/system/resources/thumbnails/057/981/914/small_2x/black-t-shirt-mockup-with-realistic-fabric-texture-and-folds-png.png",
+  },
+  {
+    id: 2,
+    category: "cloth",
+    name: "Denim Jeans",
+    description: "Straight-fit denim jeans",
+    price: 49.5,
+    discountPrice: 39.6,
+    discountPercent: 20,
+    image: "https://static.vecteezy.com/system/resources/previews/052/389/005/non_2x/slim-fit-jean-jacket-displayed-on-a-transparent-background-for-casual-wardrobe-styling-and-outfit-inspiration-jean-jacket-slim-fit-isolated-on-transparent-background-free-png.png",
+  },
+  {
+    id: 3,
+    category: "cloth",
+    name: "Leather Jacket",
+    description: "Genuine leather biker jacket",
+    price: 129.0,
+    discountPrice: null,
+    discountPercent: null,
+    image: jacket,
+  },
+  {
+    id: 4,
+    category: "cloth",
+    name: "Sports Hoodie",
+    description: "Warm hoodie for workouts",
+    price: 59.99,
+    discountPrice: 47.99,
+    discountPercent: 20,
+    image: coat,
+  },
+  {
+    id: 5,
+    category: "cloth",
+    name: "Summer Dress",
+    description: "Light knee-length dress",
+    price: 39.99,
+    discountPrice: null,
+    discountPercent: null,
+    image: women,
+  },
+
+  // DEVICES (5)
+  {
+    id: 6,
+    category: "devices",
+    name: "Smartphone X",
+    description: "High-end smartphone with OLED",
+    price: 699.0,
+    discountPrice: 629.1,
+    discountPercent: 10,
+    image: phone,
+  },
+  {
+    id: 7,
+    category: "devices",
+    name: 'Laptop Pro 14"',
+    description: "Ultra-portable laptop",
+    price: 1199.0,
+    discountPrice: null,
+    discountPercent: null,
+    image: computer,
+  },
+  {
+    id: 8,
+    category: "devices",
+    name: "Wireless Earbuds",
+    description: "Noise-cancelling true wireless",
+    price: 149.0,
+    discountPrice: 119.2,
+    discountPercent: 20,
+    image: headphone,
+  },
+  {
+    id: 9,
+    category: "devices",
+    name: "Smart Watch",
+    description: "Fitness smartwatch with GPS",
+    price: 199.0,
+    discountPrice: null,
+    discountPercent: null,
+    image: smartwatch,
+  },
+  {
+    id: 10,
+    category: "devices",
+    name: "Portable Charger",
+    description: "10,000 mAh powerbank",
+    price: 39.0,
+    discountPrice: null,
+    discountPercent: null,
+    image: bank,
+  },
+
+  // FURNITURE (5)
+  {
+    id: 11,
+    category: "furniture",
+    name: "Dining Chair",
+    description: "Wooden dining chair",
+    price: 79.0,
+    discountPrice: null,
+    discountPercent: null,
+    image: chair,
+  },
+  {
+    id: 12,
+    category: "furniture",
+    name: "Coffee Table",
+    description: "Low coffee table for living room",
+    price: 129.99,
+    discountPrice: 110.49,
+    discountPercent: 15,
+    image: "https://static.vecteezy.com/system/resources/previews/050/764/123/non_2x/modern-coffee-table-design-isolated-on-transparent-background-png.png",
+  },
+  {
+    id: 13,
+    category: "furniture",
+    name: "Office Desk",
+    description: "Writing desk with two drawers",
+    price: 249.0,
+    discountPrice: null,
+    discountPercent: null,
+    image: "https://static.vecteezy.com/system/resources/thumbnails/046/797/124/small_2x/wooden-office-desk-with-lamp-table-isolated-on-transparent-background-png.png",
+  },
+  {
+    id: 14,
+    category: "furniture",
+    name: "Bookshelf",
+    description: "Five-shelf open bookshelf",
+    price: 189.5,
+    discountPrice: null,
+    discountPercent: null,
+    image: bookself,
+  },
+  {
+    id: 15,
+    category: "furniture",
+    name: "Armchair Cozy",
+    description: "Comfortable upholstered armchair",
+    price: 299.0,
+    discountPrice: 239.2,
+    discountPercent: 20,
+    image: chair,
+  },
+
+  // TOYS (4)
+  {
+    id: 16,
+    category: "toys",
+    name: "Teddy Bear",
+    description: "Soft plush teddy bear 30cm",
+    price: 24.99,
+    discountPrice: null,
+    discountPercent: null,
+    image: "https://static.vecteezy.com/system/resources/previews/068/020/175/non_2x/a-pink-teddy-bear-toy-on-transparent-background-png.png",
+  },
+  {
+    id: 17,
+    category: "toys",
+    name: "Building Blocks",
+    description: "150-piece building set",
+    price: 34.99,
+    discountPrice: 29.74,
+    discountPercent: 15,
+    image: "https://static.vecteezy.com/system/resources/previews/059/246/334/non_2x/colorful-wooden-blocks-on-transparent-background-free-png.png",
+  },
+  {
+    id: 18,
+    category: "toys",
+    name: "Remote Car",
+    description: "Radio-controlled car",
+    price: 44.99,
+    discountPrice: null,
+    discountPercent: null,
+    image: kidscar,
+  },
+  {
+    id: 19,
+    category: "toys",
+    name: "Puzzle 1000",
+    description: "1000-piece jigsaw puzzle",
+    price: 19.5,
+    discountPrice: null,
+    discountPercent: null,
+    image: "https://www.nicepng.com/png/detail/88-880356_pepper-1-000-piece-puzzle-clementoni-the-beatles.png",
+  },
+
+  // FOOD (3)
+  {
+    id: 20,
+    category: "food",
+    name: "Organic Honey",
+    description: "Natural honey jar 500g",
+    price: 12.99,
+    discountPrice: null,
+    discountPercent: null,
+    image: "https://static.vecteezy.com/system/resources/previews/027/254/791/non_2x/honey-isolated-on-transparent-background-file-cut-out-ai-generated-png.png",
+  },
+  {
+    id: 21,
+    category: "food",
+    name: "Chocolate Box",
+    description: "Gourmet chocolate selection 250g",
+    price: 22.0,
+    discountPrice: 18.7,
+    discountPercent: 15,
+    image: "https://static.vecteezy.com/system/resources/previews/045/649/028/non_2x/chocolates-in-a-gift-box-on-transparent-background-png.png",
+  },
+  {
+    id: 22,
+    category: "food",
+    name: "Espresso Beans 1kg",
+    description: "Fresh roasted espresso beans",
+    price: 24.5,
+    discountPrice: null,
+    discountPercent: null,
+    image: bred,
+  },
+
+  // MAKE UP (3)
+  {
+    id: 23,
+    category: "make up",
+    name: "Liquid Foundation",
+    description: "Foundation 30ml for even skin",
+    price: 29.99,
+    discountPrice: 24.99,
+    discountPercent: 17,
+    image: curology,
+  },
+  {
+    id: 24,
+    category: "make up",
+    name: "Matte Lipstick",
+    description: "Long-wear matte lipstick",
+    price: 14.5,
+    discountPrice: null,
+    discountPercent: null,
+    image: "https://static.vecteezy.com/system/resources/previews/067/245/860/non_2x/3d-pink-lipstick-icon-with-gold-tube-elegant-makeup-product-illustration-on-transparent-background-for-beauty-and-cosmetics-design-png.png",
+  },
+  {
+    id: 25,
+    category: "make up",
+    name: "Mascara Volume",
+    description: "Lengthening mascara",
+    price: 19.99,
+    discountPrice: null,
+    discountPercent: null,
+    image: gucci,
+  },
+];
+
+export default products;
